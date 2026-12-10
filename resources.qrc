@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="icons">
+    <file>icon.ico</file>
+    <file>alarm-clock-blue.png</file>
+  </qresource>
+  <qresource prefix="sounds">
+    <file>parkersound.wav</file>
+  </qresource>
+</RCC>
